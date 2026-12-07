@@ -76,6 +76,13 @@ const contenidoSemanas = {
         actividades: [
            { id: 1, nombre: " 🏆 Retos" },
          ]
+    },
+    11: {
+        titulo: "Semana 11: Postal Navideña",
+        descripcion: "Crea tu postal de navidad interactiva",
+        actividades: [
+           { id: 1, nombre: " 🎄 Feliz Navidad" },
+         ]
     }
 
 };
@@ -353,6 +360,14 @@ function loadActivity(weekNumber, activityId) {
         screen.innerHTML = `
             <div style="width: 100%; max-width: 900px; height: 620px; margin: 10px auto;">
                 <iframe src="semana 10/index.html" style="width: 100%; height: 100%; border: none; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);" title="Retos"></iframe>
+            </div>
+        `;
+    }
+    else if (weekNumber === 11 && activityId === 1) {
+        // Semana 11 - Actividad: Postal de navidad
+        screen.innerHTML = `
+            <div style="width: 100%; max-width: 900px; height: 620px; margin: 10px auto;">
+                <iframe src="semana 11/index.html" style="width: 100%; height: 100%; border: none; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);" title="Retos"></iframe>
             </div>
         `;
     }

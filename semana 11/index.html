@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Postal Navideña Animada (1 Sesión) 🎄</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="contenedor-practica">
+        <header class="cabecera">
+            <span class="badge">🎄 Práctica Express • 4.º de Primaria • 1 Sesión</span>
+            <h1>Mi Postal Navideña Animada ✨</h1>
+            <p>Crea tu postal de 2 diapositivas con fondo, imágenes, transición y animaciones </p>
+        </header>
+
+        <div class="panel-grid">
+            <!-- Pasos en una sola sesión -->
+            <div class="tarjeta">
+                <h2>🛠️ Pasos de la Clase</h2>
+                <ul class="lista-pasos">
+                    <li>
+                        <span class="paso">1</span>
+                        <div><strong>Fondo y 2 hojas:</strong> Crea una presentación en blanco, agrega una 2.ª diapositiva y pon color o degradado de fondo (<em>Diseño &gt; Dar formato al fondo</em>).</div>
+                    </li>
+                    <li>
+                        <span class="paso">2</span>
+                        <div><strong>Diapositiva 1 (Portada):</strong> Escribe un título navideño (ej. <em>¡Feliz Navidad!</em>) y agrega 2 imágenes o íconos.</div>
+                    </li>
+                    <li>
+                        <span class="paso">3</span>
+                        <div><strong>Diapositiva 2 (Mensaje):</strong> Pega o escribe un mensaje corto con letra clara y agrega 1 adorno sin tapar el texto.</div>
+                    </li>
+                    <li>
+                        <span class="paso">4</span>
+                        <div><strong>Transición y animaciones:</strong> Pon <strong>1 transición</strong> (<em>Cortinas</em>, <em>Desvanecer</em> o <em>Empuje</em>) y <strong>2 animaciones verdes de Entrada</strong>.</div>
+                    </li>
+                    <li>
+                        <span class="paso">5</span>
+                        <div><strong>Probar y guardar:</strong> Presiona <strong>F5</strong> para ver tu postal y guárdala como <code>Postal_NombreApellido</code>.</div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Mensaje rápido + Lista de entrega -->
+            <div class="columna-derecha">
+                <div class="tarjeta">
+                    <h2>📜 Mensaje Rápido</h2>
+                    <p class="subtitulo">Cópialo y pégalo en tu Diapositiva 2 para avanzar más rápido:</p>
+                    <div class="caja-texto" id="mensaje-base">¡Feliz Navidad! Que estas fiestas traigan alegría, abrazos y momentos bonitos en familia.</div>
+                    <button class="btn-accion" onclick="copiarMensaje()">📋 Copiar Mensaje</button>
+                    <div id="aviso-copiado" class="aviso-exito">¡Copiado! Pégalo en tu Diapositiva 2.</div>
+                </div>
+
+                <div class="tarjeta">
+                    <h2>✅ Lista Rápida de Entrega</h2>
+                    <div class="checklist">
+                        <label><input type="checkbox" class="check-item"> 2 diapositivas con fondo de color/degradado.</label>
+                        <label><input type="checkbox" class="check-item"> Portada con título e imágenes + interior con mensaje legible.</label>
+                        <label><input type="checkbox" class="check-item"> 1 transición y 2 animaciones de entrada probadas con F5.</label>
+                        <label><input type="checkbox" class="check-item"> Guardado como <code>Postal_NombreApellido</code>.</label>
+                    </div>
+                    <div id="estado-checklist" class="progreso-texto">0 de 4 listos</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vista previa interactiva -->
+        <section class="tarjeta vista-previa">
+            <div class="cabecera-preview">
+                <h2>👀 Ejemplo de Postal Animada</h2>
+                <button class="btn-secundario" onclick="simularPostal()">▶️ Probar Animación</button>
+            </div>
+            <div class="diapositivas-demo">
+                <div class="diapo diapo-1">
+                    <span class="etiqueta-diapo">Diapositiva 1: Portada</span>
+                    <div class="elem-animado" id="anim-1">🎄⭐</div>
+                    <h3 class="elem-animado" id="anim-2">¡Feliz Navidad!</h3>
+                </div>
+                <div class="diapo diapo-2">
+                    <span class="etiqueta-diapo">Diapositiva 2: Mensaje</span>
+                    <p class="elem-animado" id="anim-3">¡Que estas fiestas traigan alegría, abrazos y momentos bonitos en familia! 🎁</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
